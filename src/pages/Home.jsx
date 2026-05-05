@@ -68,8 +68,8 @@ function Home() {
             ) : (
               <div className='text-amber-700'>No search name entered</div>
             )
-          ) : (null)
-
+          ) : (<div className='text-amber-700'>No Result found</div>
+)
         }
       </div>
     </>

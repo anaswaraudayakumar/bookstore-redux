@@ -21,7 +21,7 @@ const bookSlice= createSlice({
         error:""
     },
     reducers:{
-        //action added to wishlist
+        //action added to booklist
         
         
     },

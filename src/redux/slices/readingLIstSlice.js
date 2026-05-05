@@ -4,7 +4,6 @@ const readingListSlice = createSlice({
     name:'readingList',
     initialState:{
         list:[],
-       
         searchTerm: ""
     },
     reducers:{

@@ -4,7 +4,7 @@ import { removeAllBooks, removeReadingList, searchReadingList } from '../redux/s
 import { Link } from 'react-router-dom'
 
 function ReadingList() {
-    const { list, searchTerm } = useSelector(state => state.readingReducer)
+    const { list ,searchTerm } = useSelector(state => state.readingReducer)
     const dispatch = useDispatch()
     const filteredList = list.filter(item =>
         item.title?.toLowerCase().includes(searchTerm.toLowerCase())
@@ -15,7 +15,7 @@ function ReadingList() {
         <>
             <h1 className='text-center text-3xl font-bold text-amber-950 p-3'  >Saved Books </h1>
             <div className='flex items-center text-center justify-center mt-4 gap-2 '>
-                <input value={searchTerm}
+                <input 
                     type="text" onChange={e => dispatch(searchReadingList(e.target.value))} 
                     className='bg-white border rounded p-2 border-amber-950  text-xl  outline-none focus:ring-2 focus:ring-amber-800 ' type="text" placeholder='Input Book' />
 
